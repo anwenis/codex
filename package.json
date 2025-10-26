@@ -1,0 +1,14 @@
+{
+  "name": "binance-listing-monitor",
+  "version": "1.0.0",
+  "description": "Monitoring script for Binance spot and futures listings statistics.",
+  "type": "module",
+  "main": "src/monitor.js",
+  "scripts": {
+    "start": "node src/monitor.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "pino": "^9.0.0"
+  }
+}
